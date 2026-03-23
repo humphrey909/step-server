@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "additionalDirectories": [
+      "/Users/dnx/IdeaProjects/reactnative/step-front/src/context",
+      "/Users/dnx/IdeaProjects/reactnative/step-front/src/components",
+      "/Users/dnx/IdeaProjects/reactnative/step-front/src/screens/tabs"
+    ]
+  }
+}
